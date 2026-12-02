@@ -64,9 +64,9 @@ export const WORKS: WorksLang = {
       no: '01',
       title: '个人简历',
       tagline: '关于我 · 经历 · 核心能力',
-      items: [{ name: '个人简历 & 核心能力', meta: '5 页', slug: 'profile' }],
+      items: [{ name: '个人简历 & 核心能力', meta: '4 页', slug: 'profile' }],
       awards: ['7 年游戏交互 · 王者荣耀 / AOV / HOK'],
-      footer: '职业概况 · 学习及工作经历 · 我的简历 · 核心能力 · 游戏经历',
+      footer: '职业概况 · 学习及工作经历 · 核心能力 · 作品目录',
     },
     {
       id: 'ui50',
@@ -117,7 +117,7 @@ export const WORKS: WorksLang = {
       no: '07',
       title: '详细作品集',
       tagline: '完整版本 · 逐页查看',
-      items: [{ name: '详细作品集 · 完整版', meta: '100 页', slug: 'detailed' }],
+      items: [{ name: '详细作品集 · 完整版', meta: '99 页', slug: 'detailed' }],
       footer: '按原文件顺序浏览 · 点击图片可放大查看细节',
     },
     {
@@ -144,7 +144,7 @@ export const SECTION_COVERS: Record<string, string> = {
 }
 
 // 高清原图随站点发布；未收录的页面使用本地 WebP，避免依赖旧站。
-const LOCAL_ULTRA = new Set(["danmu/danmu-01", "danmu/danmu-02", "danmu/danmu-03", "danmu/danmu-04", "danmu/danmu-05", "danmu/danmu-06", "danmu/danmu-07", "danmu/danmu-08", "danmu/danmu-09", "danmu/danmu-10", "danmu/danmu-11", "danmu/danmu-12", "danmu/danmu-13", "danmu/danmu-14", "profile/profile-01", "profile/profile-02", "profile/profile-03", "profile/profile-04", "skills/skills-01", "skills/skills-02", "skills/skills-03", "skills/skills-04", "skills/skills-05", "skills/skills-06", "skills/skills-07", "ui50/ui50-01", "ui50/ui50-02", "ui50/ui50-03", "ui50/ui50-04", "ui50/ui50-05", "ui50/ui50-06", "ui50/ui50-07", "ui50/ui50-08", "ui50/ui50-09", "ui50/ui50-10", "ui50/ui50-11", "ui50/ui50-12", "ui50/ui50-13", "ui50/ui50-14", "ui50/ui50-15", "ui50/ui50-16", "ui50/ui50-17", "ui50/ui50-18", "zhenhuan/zhenhuan-01", "zhenhuan/zhenhuan-02", "zhenhuan/zhenhuan-03", "zhenhuan/zhenhuan-04", "zhenhuan/zhenhuan-05", "zhenhuan/zhenhuan-06", "zhenhuan/zhenhuan-07", "zhenhuan/zhenhuan-08", "zhenhuan/zhenhuan-09", "zhenhuan/zhenhuan-10", "zhenhuan/zhenhuan-11", "zhenhuan/zhenhuan-12", "zhenhuan/zhenhuan-13", "zhenhuan/zhenhuan-14", "zhenhuan/zhenhuan-15", "zhenhuan/zhenhuan-16", "zhenhuan/zhenhuan-17", "zhenhuan/zhenhuan-18", "zhenhuan/zhenhuan-19", "zhenhuan/zhenhuan-20", "zhenhuan/zhenhuan-21", "zhenhuan/zhenhuan-22", "zhenhuan/zhenhuan-23", "zhenhuan/zhenhuan-24"])
+const LOCAL_ULTRA = new Set(["danmu/danmu-01", "danmu/danmu-02", "danmu/danmu-03", "danmu/danmu-04", "danmu/danmu-05", "danmu/danmu-06", "danmu/danmu-07", "danmu/danmu-08", "danmu/danmu-09", "danmu/danmu-10", "danmu/danmu-11", "danmu/danmu-12", "danmu/danmu-13", "danmu/danmu-14", "profile/profile-01", "profile/profile-02", "profile/profile-04", "skills/skills-01", "skills/skills-02", "skills/skills-03", "skills/skills-04", "skills/skills-05", "skills/skills-06", "skills/skills-07", "ui50/ui50-01", "ui50/ui50-02", "ui50/ui50-03", "ui50/ui50-04", "ui50/ui50-05", "ui50/ui50-06", "ui50/ui50-07", "ui50/ui50-08", "ui50/ui50-09", "ui50/ui50-10", "ui50/ui50-11", "ui50/ui50-12", "ui50/ui50-13", "ui50/ui50-14", "ui50/ui50-15", "ui50/ui50-16", "ui50/ui50-17", "ui50/ui50-18", "zhenhuan/zhenhuan-01", "zhenhuan/zhenhuan-02", "zhenhuan/zhenhuan-03", "zhenhuan/zhenhuan-04", "zhenhuan/zhenhuan-05", "zhenhuan/zhenhuan-06", "zhenhuan/zhenhuan-07", "zhenhuan/zhenhuan-08", "zhenhuan/zhenhuan-09", "zhenhuan/zhenhuan-10", "zhenhuan/zhenhuan-11", "zhenhuan/zhenhuan-12", "zhenhuan/zhenhuan-13", "zhenhuan/zhenhuan-14", "zhenhuan/zhenhuan-15", "zhenhuan/zhenhuan-16", "zhenhuan/zhenhuan-17", "zhenhuan/zhenhuan-18", "zhenhuan/zhenhuan-19", "zhenhuan/zhenhuan-20", "zhenhuan/zhenhuan-21", "zhenhuan/zhenhuan-22", "zhenhuan/zhenhuan-23", "zhenhuan/zhenhuan-24"])
 
 export function ultraSrc(hd: string): string {
   const m = hd.match(/\/works\/([^/]+)\/([^/]+)\.webp$/)
