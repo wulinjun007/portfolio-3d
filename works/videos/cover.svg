@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title">
+  <title id="title">打开视频作品</title>
+  <circle cx="600" cy="375" r="100" fill="#ffffff" fill-opacity=".16"/>
+  <path d="M580 330 L655 375 L580 420 Z" fill="#ffffff"/>
+</svg>
