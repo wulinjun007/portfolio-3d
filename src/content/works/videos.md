@@ -2,7 +2,7 @@
 title: 视频作品
 ---
 
-![视频作品数据说明原图，点击可放大](/works/videos/results-evidence.png)
+![视频作品数据说明原图，点击可放大](/works/videos/results-evidence.png?v=20261203)
 
 ## 灵宝挖宝活动
 
