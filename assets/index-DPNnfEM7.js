@@ -4415,7 +4415,7 @@ title: 视频作品
 <a href="https://www.bilibili.com/video/BV1AGszevEhZ/" target="_blank" rel="noopener noreferrer">新英雄影三种获取方式，最快27号可以拿到（在 B 站观看）</a>
 
 <a href="https://www.bilibili.com/video/BV1qFsBe9ELV/" target="_blank" rel="noopener noreferrer">影8个训练任务的通关方法（在 B 站观看）</a>
-`,xP=(FC.match(/<video\b/g)??[]).length,Qce=(FC.match(/<a\s+href=/g)??[]).length,Kce=[xP?`${xP} 段视频`:"",`${Qce} 个外链`].filter(Boolean).join(" · "),Jce={title:"Works",closeLabel:"返回",hint:"继续下滑",awardsLabel:"成果",coverCtaLabel:"点击封面 · 查看全案",visitLabel:"访问作品",detailPlaceholder:"作品介绍",phImageLabel:"图片 / 视频",phButtonLabel:"跳转按钮",sections:[{id:"profile",no:"01",title:"个人简历",tagline:"关于我 · 经历 · 核心能力",items:[{name:"个人简历 & 核心能力",meta:"4 页",slug:"profile"}],awards:["7 年游戏交互 · 王者荣耀 / AOV / HOK"],footer:"职业概况 · 学习及工作经历 · 核心能力 · 作品目录"},{id:"ui50",no:"02",title:"AOV UI5.0 升级",tagline:"传说对决 · 10 年老游戏整体重构",items:[{name:"UI5.0 全案：年轻化体验升级",meta:"18 页",slug:"ui50"}],awards:["10 周年版本上线 · DAU 突破 2000 万"],footer:"核心主流流程 · 组队房间 · 玩法选择 · 排位大厅 · 选将流程 · 资源兜底 · 组件库 · 45 群复盘"},{id:"zhenhuan",no:"03",title:"合成祈福灯",tagline:"传说对决 AOV × 甄嬛传 · S+ 级海外活动",items:[{name:"甄嬛传 IP × 合成大西瓜活动全案",meta:"24 页",slug:"zhenhuan"}],awards:["超千万人参与 · 拉动整体游戏留存"],footer:"IP 联动 · 新手教学 · 多语言 RTL · 验收闭环 · 海外活动合集"},{id:"danmu",no:"04",title:"弹幕互动娱乐玩法",tagline:"王者荣耀 × 抖音 · 全网首发",items:[{name:"弹幕互动全案：玩法商业化付费",meta:"14 页",slug:"danmu"}],awards:["互动打赏与主播 / 观众参与 · 超几千倍增长"],footer:"跨平台 · 多角色状态同步 · 直播互动 · 商业化付费 · 娱乐玩法合集"},{id:"skills",no:"05",title:"软能力 & AI 工作流",tagline:"跨专业能力 · AI 提效 · 规范体系",items:[{name:"跨专业软能力全景",meta:"7 页",slug:"skills"}],footer:"AI 工作流 · 交互规范 · SOP 搭建 · PMP/CSPM-2 · 组件库设计系统 · 文章沉淀 · 网页落地 · 本地化"},{id:"method",no:"06",title:"常用方法论",tagline:"行为与体验模型 · 设计参照框架",items:[{name:"行为与体验模型图鉴",meta:"9 个模型",slug:"method"}],awards:["从触发到酬赏 · 从心流到峰终"],footer:"心流曲线 · 上瘾模型 · 福格行为模型 · 峰终定律 · 认知负荷 · 可变比率 · 旅程地图 · 八角行为模型 · 持续动机 SDT"},{id:"detailed",no:"07",title:"详细作品集",tagline:"完整版本 · 逐页查看",items:[{name:"详细作品集 · 完整版",meta:"99 页",slug:"detailed"}],footer:"按原文件顺序浏览 · 点击图片可放大查看细节"},{id:"videos",no:"08",title:"视频作品",tagline:"项目演示 · 交互过程",items:[{name:"视频作品集",meta:Kce,slug:"videos"}],footer:"活动、系统与核心流程演示"}]},qce={profile:"/portfolio-3d/works/profile/profile-01.webp",ui50:"/portfolio-3d/works/ui50/ui50-01.webp",zhenhuan:"/portfolio-3d/works/zhenhuan/zhenhuan-01.webp",danmu:"/portfolio-3d/works/danmu/danmu-01.webp",skills:"/portfolio-3d/works/skills/skills-01.webp",method:"/portfolio-3d/works/method/flow-curve.webp",detailed:"/portfolio-3d/works/detailed/page-001.avif",videos:"/portfolio-3d/works/videos/cover.svg"},Zce=new Set(["danmu/danmu-01","danmu/danmu-02","danmu/danmu-03","danmu/danmu-04","danmu/danmu-05","danmu/danmu-06","danmu/danmu-07","danmu/danmu-08","danmu/danmu-09","danmu/danmu-10","danmu/danmu-11","danmu/danmu-12","danmu/danmu-13","danmu/danmu-14","profile/profile-01","profile/profile-02","profile/profile-04","skills/skills-01","skills/skills-02","skills/skills-03","skills/skills-04","skills/skills-05","skills/skills-06","skills/skills-07","ui50/ui50-01","ui50/ui50-02","ui50/ui50-03","ui50/ui50-04","ui50/ui50-05","ui50/ui50-06","ui50/ui50-07","ui50/ui50-08","ui50/ui50-09","ui50/ui50-10","ui50/ui50-11","ui50/ui50-12","ui50/ui50-13","ui50/ui50-14","ui50/ui50-15","ui50/ui50-16","ui50/ui50-17","ui50/ui50-18","zhenhuan/zhenhuan-01","zhenhuan/zhenhuan-02","zhenhuan/zhenhuan-03","zhenhuan/zhenhuan-04","zhenhuan/zhenhuan-05","zhenhuan/zhenhuan-06","zhenhuan/zhenhuan-07","zhenhuan/zhenhuan-08","zhenhuan/zhenhuan-09","zhenhuan/zhenhuan-10","zhenhuan/zhenhuan-11","zhenhuan/zhenhuan-12","zhenhuan/zhenhuan-13","zhenhuan/zhenhuan-14","zhenhuan/zhenhuan-15","zhenhuan/zhenhuan-16","zhenhuan/zhenhuan-17","zhenhuan/zhenhuan-18","zhenhuan/zhenhuan-19","zhenhuan/zhenhuan-20","zhenhuan/zhenhuan-21","zhenhuan/zhenhuan-22","zhenhuan/zhenhuan-23","zhenhuan/zhenhuan-24"]);function UU(t){const e=t.match(/\/works\/([^/]+)\/([^/]+)\.webp$/);return!e||!Zce.has(`${e[1]}/${e[2]}`)?t:`/portfolio-3d/works-origin/${e[1]}/ultra/${e[2]}.avif`}const $ce=`---
+`,xP=(FC.match(/<video\b/g)??[]).length,Qce=(FC.match(/<a\s+href=/g)??[]).length,Kce=[xP?`${xP} 段视频`:"",`${Qce} 个外链`].filter(Boolean).join(" · "),Jce={title:"Works",closeLabel:"返回",hint:"继续下滑",awardsLabel:"成果",coverCtaLabel:"点击封面 · 查看全案",visitLabel:"访问作品",detailPlaceholder:"作品介绍",phImageLabel:"图片 / 视频",phButtonLabel:"跳转按钮",sections:[{id:"profile",no:"01",title:"个人简历",tagline:"关于我 · 经历 · 核心能力",items:[{name:"个人简历 & 核心能力",meta:"3 页",slug:"profile"}],awards:["7 年游戏交互 · 王者荣耀 / AOV / HOK"],footer:"职业概况 · 学习及工作经历 · 核心能力 · 作品目录"},{id:"ui50",no:"02",title:"AOV UI5.0 升级",tagline:"传说对决 · 10 年老游戏整体重构",items:[{name:"UI5.0 全案：年轻化体验升级",meta:"18 页",slug:"ui50"}],awards:["10 周年版本上线 · DAU 突破 2000 万"],footer:"核心主流流程 · 组队房间 · 玩法选择 · 排位大厅 · 选将流程 · 资源兜底 · 组件库 · 45 群复盘"},{id:"zhenhuan",no:"03",title:"合成祈福灯",tagline:"传说对决 AOV × 甄嬛传 · S+ 级海外活动",items:[{name:"甄嬛传 IP × 合成大西瓜活动全案",meta:"24 页",slug:"zhenhuan"}],awards:["超千万人参与 · 拉动整体游戏留存"],footer:"IP 联动 · 新手教学 · 多语言 RTL · 验收闭环 · 海外活动合集"},{id:"danmu",no:"04",title:"弹幕互动娱乐玩法",tagline:"王者荣耀 × 抖音 · 全网首发",items:[{name:"弹幕互动全案：玩法商业化付费",meta:"14 页",slug:"danmu"}],awards:["互动打赏与主播 / 观众参与 · 超几千倍增长"],footer:"跨平台 · 多角色状态同步 · 直播互动 · 商业化付费 · 娱乐玩法合集"},{id:"skills",no:"05",title:"软能力 & AI 工作流",tagline:"跨专业能力 · AI 提效 · 规范体系",items:[{name:"跨专业软能力全景",meta:"7 页",slug:"skills"}],footer:"AI 工作流 · 交互规范 · SOP 搭建 · PMP/CSPM-2 · 组件库设计系统 · 文章沉淀 · 网页落地 · 本地化"},{id:"method",no:"06",title:"常用方法论",tagline:"行为与体验模型 · 设计参照框架",items:[{name:"行为与体验模型图鉴",meta:"9 个模型",slug:"method"}],awards:["从触发到酬赏 · 从心流到峰终"],footer:"心流曲线 · 上瘾模型 · 福格行为模型 · 峰终定律 · 认知负荷 · 可变比率 · 旅程地图 · 八角行为模型 · 持续动机 SDT"},{id:"detailed",no:"07",title:"详细作品集",tagline:"完整版本 · 逐页查看",items:[{name:"详细作品集 · 完整版",meta:"98 页",slug:"detailed"}],footer:"按原文件顺序浏览 · 点击图片可放大查看细节"},{id:"videos",no:"08",title:"视频作品",tagline:"项目演示 · 交互过程",items:[{name:"视频作品集",meta:Kce,slug:"videos"}],footer:"活动、系统与核心流程演示"}]},qce={profile:"/portfolio-3d/works/profile/profile-01.webp",ui50:"/portfolio-3d/works/ui50/ui50-01.webp",zhenhuan:"/portfolio-3d/works/zhenhuan/zhenhuan-01.webp",danmu:"/portfolio-3d/works/danmu/danmu-01.webp",skills:"/portfolio-3d/works/skills/skills-01.webp",method:"/portfolio-3d/works/method/flow-curve.webp",detailed:"/portfolio-3d/works/detailed/page-001.avif",videos:"/portfolio-3d/works/videos/cover.svg"},Zce=new Set(["danmu/danmu-01","danmu/danmu-02","danmu/danmu-03","danmu/danmu-04","danmu/danmu-05","danmu/danmu-06","danmu/danmu-07","danmu/danmu-08","danmu/danmu-09","danmu/danmu-10","danmu/danmu-11","danmu/danmu-12","danmu/danmu-13","danmu/danmu-14","profile/profile-01","profile/profile-04","skills/skills-01","skills/skills-02","skills/skills-03","skills/skills-04","skills/skills-05","skills/skills-06","skills/skills-07","ui50/ui50-01","ui50/ui50-02","ui50/ui50-03","ui50/ui50-04","ui50/ui50-05","ui50/ui50-06","ui50/ui50-07","ui50/ui50-08","ui50/ui50-09","ui50/ui50-10","ui50/ui50-11","ui50/ui50-12","ui50/ui50-13","ui50/ui50-14","ui50/ui50-15","ui50/ui50-16","ui50/ui50-17","ui50/ui50-18","zhenhuan/zhenhuan-01","zhenhuan/zhenhuan-02","zhenhuan/zhenhuan-03","zhenhuan/zhenhuan-04","zhenhuan/zhenhuan-05","zhenhuan/zhenhuan-06","zhenhuan/zhenhuan-07","zhenhuan/zhenhuan-08","zhenhuan/zhenhuan-09","zhenhuan/zhenhuan-10","zhenhuan/zhenhuan-11","zhenhuan/zhenhuan-12","zhenhuan/zhenhuan-13","zhenhuan/zhenhuan-14","zhenhuan/zhenhuan-15","zhenhuan/zhenhuan-16","zhenhuan/zhenhuan-17","zhenhuan/zhenhuan-18","zhenhuan/zhenhuan-19","zhenhuan/zhenhuan-20","zhenhuan/zhenhuan-21","zhenhuan/zhenhuan-22","zhenhuan/zhenhuan-23","zhenhuan/zhenhuan-24"]);function UU(t){const e=t.match(/\/works\/([^/]+)\/([^/]+)\.webp$/);return!e||!Zce.has(`${e[1]}/${e[2]}`)?t:`/portfolio-3d/works-origin/${e[1]}/ultra/${e[2]}.avif`}const $ce=`---
 title: 王者荣耀 × 抖音 · 弹幕互动娱乐玩法
 banner: /works/danmu/banner.webp
 year: 2023
@@ -4497,201 +4497,199 @@ role: 按原文件顺序浏览 · 点击图片可放大查看
 
 ![详细作品集第 1 页](/works/detailed/page-001.avif)
 
-![详细作品集第 2 页](/works-origin/profile/ultra/profile-02.avif)
+![详细作品集第 2 页](/works-origin/profile/ultra/profile-04.avif)
 
-![详细作品集第 3 页](/works-origin/profile/ultra/profile-04.avif)
+![详细作品集第 3 页](/works/detailed/page-005.avif)
 
-![详细作品集第 4 页](/works/detailed/page-005.avif)
+![详细作品集第 4 页](/works-origin/ui50/ultra/ui50-01.avif)
 
-![详细作品集第 5 页](/works-origin/ui50/ultra/ui50-01.avif)
+![详细作品集第 5 页](/works-origin/ui50/ultra/ui50-02.avif)
 
-![详细作品集第 6 页](/works-origin/ui50/ultra/ui50-02.avif)
+![详细作品集第 6 页](/works/detailed/page-008.avif)
 
-![详细作品集第 7 页](/works/detailed/page-008.avif)
+![详细作品集第 7 页](/works/detailed/page-009.avif)
 
-![详细作品集第 8 页](/works/detailed/page-009.avif)
+![详细作品集第 8 页](/works/detailed/page-010.avif)
 
-![详细作品集第 9 页](/works/detailed/page-010.avif)
+![详细作品集第 9 页](/works/detailed/page-011.avif)
 
-![详细作品集第 10 页](/works/detailed/page-011.avif)
+![详细作品集第 10 页](/works/detailed/page-012.avif)
 
-![详细作品集第 11 页](/works/detailed/page-012.avif)
+![详细作品集第 11 页](/works/detailed/page-013.avif)
 
-![详细作品集第 12 页](/works/detailed/page-013.avif)
+![详细作品集第 12 页](/works/detailed/page-014.avif)
 
-![详细作品集第 13 页](/works/detailed/page-014.avif)
+![详细作品集第 13 页](/works/detailed/page-015.avif)
 
-![详细作品集第 14 页](/works/detailed/page-015.avif)
+![详细作品集第 14 页](/works/detailed/page-016.avif)
 
-![详细作品集第 15 页](/works/detailed/page-016.avif)
+![详细作品集第 15 页](/works/detailed/page-017.avif)
 
-![详细作品集第 16 页](/works/detailed/page-017.avif)
+![详细作品集第 16 页](/works/detailed/page-018.avif)
 
-![详细作品集第 17 页](/works/detailed/page-018.avif)
+![详细作品集第 17 页](/works/detailed/page-019.avif)
 
-![详细作品集第 18 页](/works/detailed/page-019.avif)
+![详细作品集第 18 页](/works/detailed/page-020.avif)
 
-![详细作品集第 19 页](/works/detailed/page-020.avif)
+![详细作品集第 19 页](/works/detailed/page-021.avif)
 
-![详细作品集第 20 页](/works/detailed/page-021.avif)
+![详细作品集第 20 页](/works/detailed/page-022.avif)
 
-![详细作品集第 21 页](/works/detailed/page-022.avif)
+![详细作品集第 21 页](/works/detailed/page-023.avif)
 
-![详细作品集第 22 页](/works/detailed/page-023.avif)
+![详细作品集第 22 页](/works/detailed/page-024.avif)
 
-![详细作品集第 23 页](/works/detailed/page-024.avif)
+![详细作品集第 23 页](/works/detailed/page-025.avif)
 
-![详细作品集第 24 页](/works/detailed/page-025.avif)
+![详细作品集第 24 页](/works/detailed/page-026.avif)
 
-![详细作品集第 25 页](/works/detailed/page-026.avif)
+![详细作品集第 25 页](/works/detailed/page-027.avif)
 
-![详细作品集第 26 页](/works/detailed/page-027.avif)
+![详细作品集第 26 页](/works/detailed/page-028.avif)
 
-![详细作品集第 27 页](/works/detailed/page-028.avif)
+![详细作品集第 27 页](/works/detailed/page-029.avif)
 
-![详细作品集第 28 页](/works/detailed/page-029.avif)
+![详细作品集第 28 页](/works/detailed/page-030.avif)
 
-![详细作品集第 29 页](/works/detailed/page-030.avif)
+![详细作品集第 29 页](/works/detailed/page-031.avif)
 
-![详细作品集第 30 页](/works/detailed/page-031.avif)
+![详细作品集第 30 页](/works/detailed/page-032.avif)
 
-![详细作品集第 31 页](/works/detailed/page-032.avif)
+![详细作品集第 31 页](/works/detailed/page-033.avif)
 
-![详细作品集第 32 页](/works/detailed/page-033.avif)
+![详细作品集第 32 页](/works/detailed/page-034.avif)
 
-![详细作品集第 33 页](/works/detailed/page-034.avif)
+![详细作品集第 33 页](/works/detailed/page-035.avif)
 
-![详细作品集第 34 页](/works/detailed/page-035.avif)
+![详细作品集第 34 页](/works/detailed/page-036.avif)
 
-![详细作品集第 35 页](/works/detailed/page-036.avif)
+![详细作品集第 35 页](/works/detailed/page-037.avif)
 
-![详细作品集第 36 页](/works/detailed/page-037.avif)
+![详细作品集第 36 页](/works/detailed/page-038.avif)
 
-![详细作品集第 37 页](/works/detailed/page-038.avif)
+![详细作品集第 37 页](/works/detailed/page-039.avif)
 
-![详细作品集第 38 页](/works/detailed/page-039.avif)
+![详细作品集第 38 页](/works/detailed/page-040.avif)
 
-![详细作品集第 39 页](/works/detailed/page-040.avif)
+![详细作品集第 39 页](/works/detailed/page-041.avif)
 
-![详细作品集第 40 页](/works/detailed/page-041.avif)
+![详细作品集第 40 页](/works/detailed/page-042.avif)
 
-![详细作品集第 41 页](/works/detailed/page-042.avif)
+![详细作品集第 41 页](/works/detailed/page-043.avif)
 
-![详细作品集第 42 页](/works/detailed/page-043.avif)
+![详细作品集第 42 页](/works/detailed/page-044.avif)
 
-![详细作品集第 43 页](/works/detailed/page-044.avif)
+![详细作品集第 43 页](/works/detailed/page-045.avif)
 
-![详细作品集第 44 页](/works/detailed/page-045.avif)
+![详细作品集第 44 页](/works/detailed/page-046.avif)
 
-![详细作品集第 45 页](/works/detailed/page-046.avif)
+![详细作品集第 45 页](/works-origin/zhenhuan/ultra/zhenhuan-05.avif)
 
-![详细作品集第 46 页](/works-origin/zhenhuan/ultra/zhenhuan-05.avif)
+![详细作品集第 46 页](/works/detailed/page-048.avif)
 
-![详细作品集第 47 页](/works/detailed/page-048.avif)
+![详细作品集第 47 页](/works/detailed/page-049.avif)
 
-![详细作品集第 48 页](/works/detailed/page-049.avif)
+![详细作品集第 48 页](/works/detailed/page-050.avif)
 
-![详细作品集第 49 页](/works/detailed/page-050.avif)
+![详细作品集第 49 页](/works/detailed/page-051.avif)
 
-![详细作品集第 50 页](/works/detailed/page-051.avif)
+![详细作品集第 50 页](/works/detailed/page-052.avif)
 
-![详细作品集第 51 页](/works/detailed/page-052.avif)
+![详细作品集第 51 页](/works/detailed/page-053.avif)
 
-![详细作品集第 52 页](/works/detailed/page-053.avif)
+![详细作品集第 52 页](/works/detailed/page-054.avif)
 
-![详细作品集第 53 页](/works/detailed/page-054.avif)
+![详细作品集第 53 页](/works/detailed/page-055.avif)
 
-![详细作品集第 54 页](/works/detailed/page-055.avif)
+![详细作品集第 54 页](/works-origin/zhenhuan/ultra/zhenhuan-14.avif)
 
-![详细作品集第 55 页](/works-origin/zhenhuan/ultra/zhenhuan-14.avif)
+![详细作品集第 55 页](/works-origin/zhenhuan/ultra/zhenhuan-15.avif)
 
-![详细作品集第 56 页](/works-origin/zhenhuan/ultra/zhenhuan-15.avif)
+![详细作品集第 56 页](/works-origin/zhenhuan/ultra/zhenhuan-16.avif)
 
-![详细作品集第 57 页](/works-origin/zhenhuan/ultra/zhenhuan-16.avif)
+![详细作品集第 57 页](/works-origin/zhenhuan/ultra/zhenhuan-17.avif)
 
-![详细作品集第 58 页](/works-origin/zhenhuan/ultra/zhenhuan-17.avif)
+![详细作品集第 58 页](/works-origin/zhenhuan/ultra/zhenhuan-18.avif)
 
-![详细作品集第 59 页](/works-origin/zhenhuan/ultra/zhenhuan-18.avif)
+![详细作品集第 59 页](/works/detailed/page-061.avif)
 
-![详细作品集第 60 页](/works/detailed/page-061.avif)
+![详细作品集第 60 页](/works/detailed/page-062.avif)
 
-![详细作品集第 61 页](/works/detailed/page-062.avif)
+![详细作品集第 61 页](/works/detailed/page-063.avif)
 
-![详细作品集第 62 页](/works/detailed/page-063.avif)
+![详细作品集第 62 页](/works/detailed/page-064.avif)
 
-![详细作品集第 63 页](/works/detailed/page-064.avif)
+![详细作品集第 63 页](/works/detailed/page-065.avif)
 
-![详细作品集第 64 页](/works/detailed/page-065.avif)
+![详细作品集第 64 页](/works/detailed/page-066.avif)
 
-![详细作品集第 65 页](/works/detailed/page-066.avif)
+![详细作品集第 65 页](/works/detailed/page-067.avif)
 
-![详细作品集第 66 页](/works/detailed/page-067.avif)
+![详细作品集第 66 页](/works/detailed/page-068.avif)
 
-![详细作品集第 67 页](/works/detailed/page-068.avif)
+![详细作品集第 67 页](/works/detailed/page-069.avif)
 
-![详细作品集第 68 页](/works/detailed/page-069.avif)
+![详细作品集第 68 页](/works/detailed/page-070.avif)
 
-![详细作品集第 69 页](/works/detailed/page-070.avif)
+![详细作品集第 69 页](/works-origin/danmu/ultra/danmu-02.avif)
 
-![详细作品集第 70 页](/works-origin/danmu/ultra/danmu-02.avif)
+![详细作品集第 70 页](/works-origin/danmu/ultra/danmu-03.avif)
 
-![详细作品集第 71 页](/works-origin/danmu/ultra/danmu-03.avif)
+![详细作品集第 71 页](/works-origin/danmu/ultra/danmu-04.avif)
 
-![详细作品集第 72 页](/works-origin/danmu/ultra/danmu-04.avif)
+![详细作品集第 72 页](/works/detailed/page-074.avif)
 
-![详细作品集第 73 页](/works/detailed/page-074.avif)
+![详细作品集第 73 页](/works-origin/danmu/ultra/danmu-06.avif)
 
-![详细作品集第 74 页](/works-origin/danmu/ultra/danmu-06.avif)
+![详细作品集第 74 页](/works/detailed/page-076.avif)
 
-![详细作品集第 75 页](/works/detailed/page-076.avif)
+![详细作品集第 75 页](/works/detailed/page-077.avif)
 
-![详细作品集第 76 页](/works/detailed/page-077.avif)
+![详细作品集第 76 页](/works-origin/danmu/ultra/danmu-09.avif)
 
-![详细作品集第 77 页](/works-origin/danmu/ultra/danmu-09.avif)
+![详细作品集第 77 页](/works/detailed/page-079.avif)
 
-![详细作品集第 78 页](/works/detailed/page-079.avif)
+![详细作品集第 78 页](/works/detailed/page-080.avif)
 
-![详细作品集第 79 页](/works/detailed/page-080.avif)
+![详细作品集第 79 页](/works-origin/danmu/ultra/danmu-12.avif)
 
-![详细作品集第 80 页](/works-origin/danmu/ultra/danmu-12.avif)
+![详细作品集第 80 页](/works-origin/danmu/ultra/danmu-13.avif)
 
-![详细作品集第 81 页](/works-origin/danmu/ultra/danmu-13.avif)
+![详细作品集第 81 页](/works/detailed/page-083.avif)
 
-![详细作品集第 82 页](/works/detailed/page-083.avif)
+![详细作品集第 82 页](/works/detailed/page-084.avif)
 
-![详细作品集第 83 页](/works/detailed/page-084.avif)
+![详细作品集第 83 页](/works/detailed/page-085.avif)
 
-![详细作品集第 84 页](/works/detailed/page-085.avif)
+![详细作品集第 84 页](/works/detailed/page-086.avif)
 
-![详细作品集第 85 页](/works/detailed/page-086.avif)
+![详细作品集第 85 页](/works-origin/skills/ultra/skills-01.avif)
 
-![详细作品集第 86 页](/works-origin/skills/ultra/skills-01.avif)
+![详细作品集第 86 页](/works/detailed/page-088.avif)
 
-![详细作品集第 87 页](/works/detailed/page-088.avif)
+![详细作品集第 87 页](/works/detailed/page-089.avif)
 
-![详细作品集第 88 页](/works/detailed/page-089.avif)
+![详细作品集第 88 页](/works/detailed/page-090.avif)
 
-![详细作品集第 89 页](/works/detailed/page-090.avif)
+![详细作品集第 89 页](/works/detailed/page-091.avif)
 
-![详细作品集第 90 页](/works/detailed/page-091.avif)
+![详细作品集第 90 页](/works/detailed/page-092.avif)
 
-![详细作品集第 91 页](/works/detailed/page-092.avif)
+![详细作品集第 91 页](/works/detailed/page-093.avif)
 
-![详细作品集第 92 页](/works/detailed/page-093.avif)
+![详细作品集第 92 页](/works/detailed/page-094.avif)
 
-![详细作品集第 93 页](/works/detailed/page-094.avif)
+![详细作品集第 93 页](/works/detailed/page-095.avif)
 
-![详细作品集第 94 页](/works/detailed/page-095.avif)
+![详细作品集第 94 页](/works/detailed/page-096.avif)
 
-![详细作品集第 95 页](/works/detailed/page-096.avif)
+![详细作品集第 95 页](/works/detailed/page-097.avif)
 
-![详细作品集第 96 页](/works/detailed/page-097.avif)
+![详细作品集第 96 页](/works/detailed/page-098.avif)
 
-![详细作品集第 97 页](/works/detailed/page-098.avif)
+![详细作品集第 97 页](/works/detailed/page-099.avif)
 
-![详细作品集第 98 页](/works/detailed/page-099.avif)
-
-![详细作品集第 99 页](/works/detailed/page-100.avif)
+![详细作品集第 98 页](/works/detailed/page-100.avif)
 `,tfe=`---
 title: 常用方法论 · 行为与体验模型
 banner: /works/method/banner.webp
@@ -4886,8 +4884,6 @@ tags: [个人简历, 工作经历, 核心能力, 7年游戏交互]
 ## 学习及工作经历
 
 从环境艺术设计到游戏交互设计：重庆工商职业学院毕业后，先后经历中软国际（腾讯 V 岗）、光娱游戏、拿手好戏（腾讯驻场）、腾娱互动，7 年游戏交互深耕王者荣耀、AOV、HOK 等头部产品。
-
-![学习及工作经历全览](/works/profile/profile-02.webp)
 
 ## 核心能力
 
