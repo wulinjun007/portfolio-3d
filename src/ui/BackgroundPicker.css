@@ -1,0 +1,45 @@
+.bg-picker {
+  position: absolute;
+  z-index: 30;
+  right: clamp(14px, 2vw, 28px);
+  top: clamp(110px, 30vh, 300px);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  color: rgba(246, 243, 234, .8);
+  font: 500 11px/1.2 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  letter-spacing: .08em;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, .9);
+}
+.bg-picker-options { display: flex; flex-direction: column; }
+.bg-picker-button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.bg-picker-swatch {
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.6);
+  box-shadow: 0 2px 8px rgba(0,0,0,.38);
+}
+.bg-picker-button.black .bg-picker-swatch { background: #101513; }
+.bg-picker-button.olive .bg-picker-swatch { background: #4b593c; }
+.bg-picker-button.gradient .bg-picker-swatch { background: linear-gradient(145deg,#756a67,#859082); }
+.bg-picker-button[aria-pressed='true'] .bg-picker-swatch { outline: 2px solid #e9b665; outline-offset: 3px; }
+.bg-picker-button:focus-visible { outline: 2px solid #fff; outline-offset: 0; }
+.bg-picker-current { min-height: 1.2em; font-size: 10px; white-space: nowrap; }
+@media (max-width: 640px) {
+  .bg-picker { right: 8px; top: 116px; gap: 1px; }
+  .bg-picker-button { width: 40px; height: 40px; }
+  .bg-picker-swatch { width: 19px; height: 19px; }
+  .bg-picker-current { max-width: 48px; letter-spacing: 0; font-size: 9px; }
+}

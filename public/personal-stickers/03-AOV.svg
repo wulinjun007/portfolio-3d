@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="235" height="144" viewBox="0 0 235 144" role="img" aria-label="AOV原创个人涂鸦贴纸">
+<title>AOV · 个人标签</title>
+<path d="M20 22 Q28 11 49 15 L315 13 Q342 14 340 36 L345 97 Q345 117 320 116 L72 120 52 130 54 118 27 117 Q10 113 13 94 Z" transform="scale(0.6527777777777778 1)" fill="#fffdf8" stroke="#fffdf8" stroke-width="13" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M20 22 Q28 11 49 15 L315 13 Q342 14 340 36 L345 97 Q345 117 320 116 L72 120 52 130 54 118 27 117 Q10 113 13 94 Z" transform="scale(0.6527777777777778 1)" fill="#fffdf8" stroke="#25292a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M30 37 Q48 21 77 28 Q96 35 91 57 Q91 79 76 96 Q51 106 32 91 Q20 76 24 54Z" fill="#94bbdf" opacity=".55"/>
+<g transform="translate(20 23)" stroke="#25292a" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"><path d="M38 19 60 27 57 49Q53 62 38 69 23 62 19 49L16 27Z" fill="#91b9e3"/><path d="M38 25v35M26 40h24" fill="none"/><circle cx="38" cy="40" r="3" fill="#ffe38a"/></g>
+<text x="102" y="83" fill="#25292a" font-family="PingFang SC,Heiti SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="47" font-weight="800">AOV</text>
+<path d="M106 98 Q130 101 154 98" fill="none" stroke="#94bbdf" stroke-width="5" stroke-linecap="round"/>
+</svg>

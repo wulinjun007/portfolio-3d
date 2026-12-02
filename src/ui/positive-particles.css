@@ -1,0 +1,22 @@
+.positive-particles {
+  position: fixed;
+  inset: 0;
+  z-index: 15;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.positive-particle {
+  position: absolute;
+  left: 0;
+  top: 0;
+  object-fit: contain;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .positive-particles { display: none; }
+}
