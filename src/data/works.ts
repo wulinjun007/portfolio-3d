@@ -62,9 +62,9 @@ export const WORKS: WorksLang = {
     {
       id: 'profile',
       no: '01',
-      title: '个人简历',
-      tagline: '关于我 · 经历 · 核心能力',
-      items: [{ name: '个人简历 & 核心能力', meta: '3 页', slug: 'profile' }],
+      title: '核心能力',
+      tagline: '关于我 · 核心能力',
+      items: [{ name: '核心能力 · 关于我', meta: '3 页', slug: 'profile' }],
       awards: ['7 年游戏交互 · 王者荣耀 / AOV / HOK'],
       footer: '职业概况 · 核心能力 · 作品目录',
     },
