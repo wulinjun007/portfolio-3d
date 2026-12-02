@@ -2,7 +2,7 @@
 title: 王者荣耀 × 抖音 · 弹幕互动娱乐玩法
 banner: /works/danmu/banner.webp
 year: 2023
-role: 核心交互设计师 · 拿手好戏（腾讯驻场）
+role: 核心交互设计师
 tags: [王者荣耀, 抖音, 直播互动, 商业化付费]
 ---
 

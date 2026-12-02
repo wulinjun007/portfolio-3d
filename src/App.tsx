@@ -3,7 +3,6 @@ import { Canvas } from '@react-three/fiber'
 import { motion, useScroll, useTransform, type MotionValue } from 'framer-motion'
 import * as THREE from 'three'
 import Scene from './scene/Scene'
-import Resume from './ui/Resume'
 import PositiveParticles from './ui/PositiveParticles'
 import { REACTION_ASSETS } from './positiveManifest'
 import Works from './ui/Works'
@@ -118,9 +117,6 @@ export default function App() {
   const scrimOpacity = useTransform(scrollY, [0, 520], [0, 0.4])
   // 首屏滚动提示随之淡出
   const cueOpacity = useTransform(scrollY, [0, 160], [1, 0])
-  // 磨砂右轨：进入履历区后淡入（首屏不磨砂）
-  const vh = typeof window !== 'undefined' ? window.innerHeight : 800
-  const railOpacity = useTransform(scrollY, [vh * 0.5, vh * 1.1], [0, 1])
   // 首屏装饰画框/角标：滚动后淡出
   const heroChromeOpacity = useTransform(scrollY, [0, 280], [1, 0])
 
@@ -151,9 +147,6 @@ export default function App() {
       {/* 作品区固定蒙层：仅压暗 */}
       <motion.div className="stage-fog" style={{ background: fogBg }} aria-hidden="true" />
 
-      {/* 固定磨砂右轨（进入履历区淡入） */}
-      <motion.div className="glass-rail" style={{ opacity: railOpacity }} aria-hidden="true" />
-
       {/* 首屏装饰：发丝内框 + 四角定位标 + 角标元数据（随滚动淡出） */}
       <motion.div className="hero-chrome" style={{ opacity: heroChromeOpacity }} aria-hidden="true">
         <div className="hero-frame" />
@@ -175,7 +168,6 @@ export default function App() {
       {/* 可滚动内容 */}
       <main className="content">
         <Hero cueOpacity={cueOpacity} />
-        <Resume />
         <Works innerRef={worksRef} />
       </main>
 
