@@ -113,6 +113,8 @@ export default function App() {
     [0, 1],
     ['rgba(0, 0, 0, 0)', 'rgba(0, 0, 0, 0.41)']
   )
+  // 首页默认模型随作品区进入视口柔和淡出；画布始终保留，反向滚动不重建。
+  const modelOpacity = useTransform(worksProgress, [0, 1], [1, 0])
   // 滚动渐暗：离开首屏后压暗 3D 场景，保证履历文字可读
   const scrimOpacity = useTransform(scrollY, [0, 520], [0, 0.4])
   // 首屏滚动提示随之淡出
@@ -126,7 +128,7 @@ export default function App() {
       <LoadingScreen />
 
       {/* 固定的 3D 背景 */}
-      <div className="scene-bg">
+      <motion.div className="scene-bg" style={{ opacity: modelOpacity }}>
         <Canvas
           shadows={!window.matchMedia?.("(pointer: coarse)").matches && window.innerWidth > 640 ? { type: THREE.PCFShadowMap } : false}
           dpr={[1, window.innerWidth <= 640 ? 1.75 : 2]}
@@ -139,7 +141,7 @@ export default function App() {
             <Scene />
           </Suspense>
         </Canvas>
-      </div>
+      </motion.div>
 
       {/* 滚动渐暗蒙层 */}
       <motion.div className="scrim" style={{ opacity: scrimOpacity }} aria-hidden="true" />

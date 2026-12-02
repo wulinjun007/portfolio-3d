@@ -314,11 +314,7 @@ function Man2({
     }
   }, [])
 
-  // 作品区画廊 DOM 元素（决定作品入场 / 横移阶段的帧）
-  const galleryEl = useRef<any>(null)
-
   // 复用对象，避免每帧分配
-  const frameSmooth = useRef(0)
   const posA = useRef(new THREE.Vector3())
   const posB = useRef(new THREE.Vector3())
 
@@ -335,35 +331,11 @@ function Man2({
   const paraQuat = useRef(new THREE.Quaternion())
 
   useFrame((_, dt) => {
-    const a = 1 - Math.pow(cam.damping, dt)
-
-    // 首页之后直接进入作品目录；用画廊进入视口的进度连续驱动镜头，
-    // 不再依赖已经移除的履历锚点，也不添加额外滚动空白。
-    let frameTarget = 0
-    let inWorks = false
-    if (!galleryEl.current) galleryEl.current = document.querySelector('.wk-gallery')
-    if (galleryEl.current) {
-      const ih = window.innerHeight
-      const rectTop = galleryEl.current.getBoundingClientRect().top
-      const range = Math.max(0, galleryEl.current.offsetHeight - ih)
-      const entranceEnd = Math.min(RESUME_FRAMES + WORKS_ENTRANCE, totalFrames)
-      if (rectTop < ih) {
-        inWorks = true
-        if (rectTop > 0) {
-          const p = THREE.MathUtils.clamp(1 - rectTop / Math.max(1, ih), 0, 1)
-          frameTarget = entranceEnd * THREE.MathUtils.smoothstep(p, 0, 1)
-        } else {
-          const scrolled = THREE.MathUtils.clamp(-rectTop, 0, range)
-          const p = THREE.MathUtils.clamp(scrolled / window.innerWidth, 0, 1)
-          frameTarget = entranceEnd + (totalFrames - entranceEnd) * p
-        }
-      }
-    }
-    // 缓动程度随目标帧过渡：≤RESUME_FRAMES 正常平滑；入场段渐关；入场后 a=1（直接跟手、无 smooth）
-    const smoothOff = THREE.MathUtils.smoothstep(frameTarget, RESUME_FRAMES, RESUME_FRAMES + WORKS_ENTRANCE)
-    const aEff = THREE.MathUtils.lerp(a, 1, smoothOff)
-    frameSmooth.current += (frameTarget - frameSmooth.current) * aEff
-    const frame = frameSmooth.current
+    // 旧履历镜头曾在一屏滚动中急速推进至脸部特写，反向滚动还会跨越对焦边界。
+    // 维持首屏默认机位，作品区出现时由外层画布透明度平滑淡出；上滑时原位恢复。
+    const frame = 0
+    const inWorks = false
+    const smoothOff = 0
     // 所有 clip 共享时间轴：time = frame/FPS，各自钳到自身时长
     // （较短的 clip 播完后保持末帧，相机 clip CameraAction 走满 totalFrames）
     // The mixer may skip reapplying an unchanged quaternion: first remove the
