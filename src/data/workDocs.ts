@@ -12,6 +12,8 @@
 // 资源（图/视频）放到 public/works/ 下，用 /works/... 绝对路径引用。
 // 列表（works.ts 的 item）通过 `slug` 关联到此处的 md；没有 slug 的 item 仍走占位详情。
 
+import { WORKS_ASSET_VERSION } from './works'
+
 export interface WorkDoc {
   slug: string
   title?: string
@@ -57,12 +59,24 @@ function parseFrontmatter(raw: string): {
   return { data, body: m[2].trim() }
 }
 
+// 2026.12.10 换版的板块：图片路径没变、内容全换，详情里的图片地址统一带版本号，回访不会命中旧缓存。
+const VERSIONED_SLUGS = new Set(['profile', 'ui50', 'zhenhuan', 'danmu', 'skills', 'detailed'])
+const withVersion = (url: string) => (url.includes('?') ? url : `${url}?v=${WORKS_ASSET_VERSION}`)
+
 const docs: Record<string, WorkDoc> = {}
 for (const path in files) {
   const slug = path.split('/').pop()!.replace(/\.md$/, '')
   // 详情 Markdown 的本地素材原先从站点根目录加载；项目站点需要加上部署前缀。
   const raw = files[path].replace(/\/(works(?:-origin)?)\//g, `${import.meta.env.BASE_URL}$1/`)
-  const { data, body } = parseFrontmatter(raw)
+  const { data, body: parsedBody } = parseFrontmatter(raw)
+  let body = parsedBody
+  if (VERSIONED_SLUGS.has(slug)) {
+    if (typeof data.banner === 'string') data.banner = withVersion(data.banner)
+    body = body.replace(
+      /(!\[[^\]]*\]\()([^)\s]+)(\))/g,
+      (_m, pre: string, url: string, post: string) => pre + withVersion(url) + post,
+    )
+  }
   docs[slug] = { slug, ...data, body } as WorkDoc
 }
 
